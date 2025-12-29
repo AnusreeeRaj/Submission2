@@ -1,0 +1,69 @@
+header{
+    z-index: 1;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #213670;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+main {
+  background-image: url("nest_csimg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 80vh;
+}
+
+.accordion{
+    margin-top: 100px;
+    position: relative;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.write-us container{
+    margin-top: 100px;
+    position: relative;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+
+
+
+
+
+.foot-panel1{
+    background-color: #223670;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.foot-panel2{
+    background-color: #223670;
+    color: white;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.copyright{
+    background-color: #223670;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
